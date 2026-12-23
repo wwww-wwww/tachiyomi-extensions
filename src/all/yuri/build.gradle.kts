@@ -6,9 +6,8 @@ plugins {
 
 keiyoushi {
     name = "Yuri"
-    versionCode = 31
+    versionCode = 32
     contentWarning = ContentWarning.SAFE
-    libVersion = "1.4"
 
     source {
         lang = "all"
@@ -17,7 +16,6 @@ keiyoushi {
     }
 
     deeplink {
-        host("yuri.grass.moe")
         path("/series/..*")
         path("/multi/..*")
     }
