@@ -1,7 +1,7 @@
 {
     "name": "Yuri",
     "badgeLabel": "U",
-    "signingKey": "c0fa9a982d5bddfe65cb44972e6e103606c59287c83cb8da67a8f94a66bff11c",
+    "signingKey": "799dc57c8cb5620e5517966cac477544ee7c1721ca684de9a52be3e421da0f83",
     "contact": {
         "website": "https://yuri.grass.moe"
     },
@@ -11,13 +11,13 @@
                 "name": "Yuri",
                 "packageName": "eu.kanade.tachiyomi.extension.all.yuri",
                 "resources": {
-                    "apkUrl": "https://github.com/wwww-wwww/tachiyomi-extensions/raw/repo/apk/tachiyomi-all.yuri-v1.4.31-release.apk",
+                    "apkUrl": "https://github.com/wwww-wwww/tachiyomi-extensions/raw/repo/apk/tachiyomi-all.yuri-v1.6.32-release.apk",
                     "iconUrl": "https://github.com/wwww-wwww/tachiyomi-extensions/raw/repo/icon/eu.kanade.tachiyomi.extension.all.yuri.png",
-                    "jarUrl": "https://github.com/wwww-wwww/tachiyomi-extensions/raw/repo/jar/tachiyomi-all.yuri-v1.4.31.jar"
+                    "jarUrl": "https://github.com/wwww-wwww/tachiyomi-extensions/raw/repo/jar/tachiyomi-all.yuri-v1.6.32.jar"
                 },
-                "extensionLib": "1.4",
-                "versionCode": "31",
-                "versionName": "1.4.31",
+                "extensionLib": "1.6",
+                "versionCode": "32",
+                "versionName": "1.6.32",
                 "contentWarning": "CONTENT_WARNING_SAFE",
                 "sources": [
                     {
